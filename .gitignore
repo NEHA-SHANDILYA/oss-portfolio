@@ -1,0 +1,24 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Node (scratch spikes only; real code lives in the per-project repos)
+node_modules/
+dist/
+coverage/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Secrets: never commit provider keys (MSG91 authkey, Interakt key, Novu secret)
+.env
+.env.*
+!.env.example
+*.pem
+
+# Local scratch: API responses captured while verifying provider behaviour
+scratch/
+*.local.md
